@@ -1,0 +1,224 @@
+
+/* =========================
+   DASAR HALAMAN
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    margin: 30px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    color: #2c3e50;
+}
+
+/* =========================
+   LINK
+========================= */
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   TABEL
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #334155;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tr:hover {
+    background-color: #eef2ff;
+}
+
+/* =========================
+   FORM TAMBAH DAN EDIT
+========================= */
+
+form:not([style*="display: inline"]) {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* =========================
+   TOMBOL
+========================= */
+
+button,
+input[type="submit"] {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 9px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+/* Tombol hapus pada tabel */
+
+td form button {
+    background-color: #dc2626;
+}
+
+td form button:hover {
+    background-color: #b91c1c;
+}
+
+/* Form hapus dalam tabel */
+
+td form {
+    display: inline;
+    margin: 0;
+}
+
+td form input {
+    width: auto;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.pagination {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.pagination a,
+.pagination strong {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 3px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    background-color: white;
+    color: #333;
+}
+
+.pagination a:hover {
+    background-color: #334155;
+    color: white;
+    text-decoration: none;
+}
+
+.pagination strong {
+    background-color: #334155;
+    color: white;
+    border-color: #334155;
+}
+
+/* =========================
+   PESAN
+========================= */
+
+.success {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* =========================
+   TAMPILAN HP
+========================= */
+
+@media screen and (max-width: 768px) {
+    body {
+        margin: 15px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+
+    button {
+        padding: 7px 10px;
+    }
+
+    .pagination a,
+    .pagination strong {
+        padding: 6px 9px;
+    }
+}
